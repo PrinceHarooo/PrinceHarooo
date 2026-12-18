@@ -20,8 +20,7 @@
 
 - 🎓 **Netcentric Computing** student at **UiTM Shah Alam**
 - 🛠️ **Former Minecraft Bedrock Developer**
-- 🔌 Exploring **Networking**, and **Cybersecurity** (Cisco NetAcad)
-- 🐳 Into **Docker**, **self-hosting**, and building web systems
+- 🔌 Exploring **Networking**, and **Cybersecurity**
 
 ---
 
