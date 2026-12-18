@@ -71,9 +71,7 @@ past_experience:
   <br/>
   <img src="https://img.shields.io/badge/Node.js-141321?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js" />
   <img src="https://img.shields.io/badge/NPM-141321?style=for-the-badge&logo=npm&logoColor=CB3837" alt="NPM" />
-  <img src="https://img.shields.io/badge/Arduino_%2F_ESP32-141321?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino / ESP32" />
   <img src="https://img.shields.io/badge/Docker-141321?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-141321?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="Cisco Packet Tracer" />
 </p>
 
 <br/>
